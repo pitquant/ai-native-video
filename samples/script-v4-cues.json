@@ -1,0 +1,408 @@
+{
+  "duration": 102.6827,
+  "audio_wav": "./voice/v4-scriptA.wav",
+  "audio_mp3": "./voice/v4-scriptA.mp3",
+  "words_json": "./voice/v4-scriptA.words.json",
+  "scenes": [
+    {
+      "id": "hook_pain",
+      "label": "起·痛点",
+      "start": 0.0,
+      "end": 10.3
+    },
+    {
+      "id": "hook_reveal",
+      "label": "起·破题",
+      "start": 10.3,
+      "end": 20.1
+    },
+    {
+      "id": "market_intro",
+      "label": "承·按市场选",
+      "start": 20.1,
+      "end": 23.86
+    },
+    {
+      "id": "repo_yfinance",
+      "label": "美股ETF",
+      "repo": "yfinance",
+      "start": 23.86,
+      "end": 33.82
+    },
+    {
+      "id": "repo_openbb",
+      "label": "全球AI投研",
+      "repo": "OpenBB",
+      "start": 33.82,
+      "end": 41.92
+    },
+    {
+      "id": "repo_ccxt",
+      "label": "加密货币",
+      "repo": "ccxt",
+      "start": 41.92,
+      "end": 48.88
+    },
+    {
+      "id": "repo_akshare",
+      "label": "A股主力",
+      "repo": "AKShare",
+      "start": 48.88,
+      "end": 55.1
+    },
+    {
+      "id": "repo_tushare",
+      "label": "财报基本面",
+      "repo": "TuShare",
+      "start": 55.1,
+      "end": 59.34
+    },
+    {
+      "id": "repo_easyquotation",
+      "label": "实时盘口",
+      "repo": "easyquotation",
+      "start": 59.34,
+      "end": 64.96
+    },
+    {
+      "id": "repo_efinance",
+      "label": "基金转债",
+      "repo": "efinance",
+      "start": 64.96,
+      "end": 67.9
+    },
+    {
+      "id": "repo_ashare",
+      "label": "5KB单文件",
+      "repo": "Ashare",
+      "start": 67.9,
+      "end": 73.36
+    },
+    {
+      "id": "twist_warning",
+      "label": "转·避坑反转",
+      "start": 73.36,
+      "end": 94.64
+    },
+    {
+      "id": "outro_combos",
+      "label": "合·4大组合表",
+      "start": 94.64,
+      "end": 103.8
+    }
+  ],
+  "cues": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.5,
+      "text": "很多人刚开始写量化"
+    },
+    {
+      "id": 1,
+      "start": 1.5,
+      "end": 3.38,
+      "text": "第一道坎其实不是策略"
+    },
+    {
+      "id": 2,
+      "start": 3.38,
+      "end": 4.78,
+      "text": "而是被数据劝退"
+    },
+    {
+      "id": 3,
+      "start": 4.78,
+      "end": 7.66,
+      "text": "收费行情接口动辄一年几千上万"
+    },
+    {
+      "id": 4,
+      "start": 7.66,
+      "end": 9.2,
+      "text": "还没跑出第一个回测"
+    },
+    {
+      "id": 5,
+      "start": 9.2,
+      "end": 10.3,
+      "text": "就得先掏钱"
+    },
+    {
+      "id": 6,
+      "start": 10.3,
+      "end": 13.3,
+      "text": "其实前期验证想法根本不用花这笔钱"
+    },
+    {
+      "id": 7,
+      "start": 13.3,
+      "end": 16.1,
+      "text": "GitHub 上这 8 个免费开源行情库"
+    },
+    {
+      "id": 8,
+      "start": 16.1,
+      "end": 17.76,
+      "text": "加起来超过 20 万星"
+    },
+    {
+      "id": 9,
+      "start": 18.22,
+      "end": 20.1,
+      "text": "完全够个人零成本跑通"
+    },
+    {
+      "id": 10,
+      "start": 20.1,
+      "end": 21.74,
+      "text": "怎么挑其实很简单"
+    },
+    {
+      "id": 11,
+      "start": 21.74,
+      "end": 23.86,
+      "text": "按你做的市场对号入座就行"
+    },
+    {
+      "id": 12,
+      "start": 23.86,
+      "end": 25.9,
+      "text": "如果你做美股和 ETF"
+    },
+    {
+      "id": 13,
+      "start": 25.9,
+      "end": 27.36,
+      "text": "入门最省事的"
+    },
+    {
+      "id": 14,
+      "start": 27.36,
+      "end": 28.34,
+      "text": "是 yfinance"
+    },
+    {
+      "id": 15,
+      "start": 28.34,
+      "end": 30.52,
+      "text": "连 API Key 都不用申请"
+    },
+    {
+      "id": 16,
+      "start": 30.52,
+      "end": 33.82,
+      "text": "一行代码就能把日线和期权拉下来"
+    },
+    {
+      "id": 17,
+      "start": 33.82,
+      "end": 35.36,
+      "text": "要是想把全球股票"
+    },
+    {
+      "id": 18,
+      "start": 35.36,
+      "end": 38.94,
+      "text": "债券和宏观指标接进 AI 投研流程"
+    },
+    {
+      "id": 19,
+      "start": 38.94,
+      "end": 41.92,
+      "text": "直接用 7 万多星的 OpenBB 当底座"
+    },
+    {
+      "id": 20,
+      "start": 41.92,
+      "end": 43.34,
+      "text": "玩加密货币的话"
+    },
+    {
+      "id": 21,
+      "start": 43.34,
+      "end": 44.98,
+      "text": "基本绕不开 ccxt"
+    },
+    {
+      "id": 22,
+      "start": 44.98,
+      "end": 46.38,
+      "text": "一套标准接口"
+    },
+    {
+      "id": 23,
+      "start": 46.38,
+      "end": 48.88,
+      "text": "就能打通 100 多家交易所的盘口和 K 线"
+    },
+    {
+      "id": 24,
+      "start": 48.88,
+      "end": 50.02,
+      "text": "回到国内 A 股"
+    },
+    {
+      "id": 25,
+      "start": 50.02,
+      "end": 51.9,
+      "text": "用得最多的是 AKShare"
+    },
+    {
+      "id": 26,
+      "start": 51.9,
+      "end": 55.1,
+      "text": "股票、期货和宏观数据全免费"
+    },
+    {
+      "id": 27,
+      "start": 55.1,
+      "end": 57.62,
+      "text": "需要规整的财报和基本面指标"
+    },
+    {
+      "id": 28,
+      "start": 57.62,
+      "end": 59.34,
+      "text": "可以配一个老牌的 TuShare"
+    },
+    {
+      "id": 29,
+      "start": 59.34,
+      "end": 61.9,
+      "text": "剩下三个是特别顺手的轻量工具"
+    },
+    {
+      "id": 30,
+      "start": 61.9,
+      "end": 63.36,
+      "text": "盯 A 股实时盘口"
+    },
+    {
+      "id": 31,
+      "start": 63.36,
+      "end": 64.54,
+      "text": "用 easyquotation"
+    },
+    {
+      "id": 32,
+      "start": 64.96,
+      "end": 66.84,
+      "text": "补齐公募基金和可转债"
+    },
+    {
+      "id": 33,
+      "start": 66.84,
+      "end": 67.9,
+      "text": "找 efinance"
+    },
+    {
+      "id": 34,
+      "start": 67.9,
+      "end": 69.26,
+      "text": "不想折腾环境时"
+    },
+    {
+      "id": 35,
+      "start": 69.26,
+      "end": 71.5,
+      "text": "用只有 5KB 单文件的 Ashare"
+    },
+    {
+      "id": 36,
+      "start": 71.5,
+      "end": 73.36,
+      "text": "就能直出日线和分钟线"
+    },
+    {
+      "id": 37,
+      "start": 73.36,
+      "end": 74.74,
+      "text": "不过说句大实话"
+    },
+    {
+      "id": 38,
+      "start": 74.74,
+      "end": 76.9,
+      "text": "免费接口并不是万能的"
+    },
+    {
+      "id": 39,
+      "start": 76.9,
+      "end": 79.62,
+      "text": "拿它们做入门学习和策略初筛完全够用"
+    },
+    {
+      "id": 40,
+      "start": 79.96,
+      "end": 81.16,
+      "text": "但你真要跑五年"
+    },
+    {
+      "id": 41,
+      "start": 81.16,
+      "end": 82.44,
+      "text": "十年的严肃回测"
+    },
+    {
+      "id": 42,
+      "start": 82.44,
+      "end": 84.4,
+      "text": "一定要自己补齐退市股票"
+    },
+    {
+      "id": 43,
+      "start": 84.4,
+      "end": 86.12,
+      "text": "核对清楚复权口径"
+    },
+    {
+      "id": 44,
+      "start": 86.12,
+      "end": 88.84,
+      "text": "免费源最常见的坑就是缺退市数据"
+    },
+    {
+      "id": 45,
+      "start": 88.84,
+      "end": 90.84,
+      "text": "一不小心就会跑出一条"
+    },
+    {
+      "id": 46,
+      "start": 91.24,
+      "end": 92.38,
+      "text": "看起来很美"
+    },
+    {
+      "id": 47,
+      "start": 92.38,
+      "end": 94.64,
+      "text": "实盘根本赚不到的假曲线"
+    },
+    {
+      "id": 48,
+      "start": 94.64,
+      "end": 96.78,
+      "text": "我按四个常见市场配好了组合表"
+    },
+    {
+      "id": 49,
+      "start": 96.78,
+      "end": 98.98,
+      "text": "放在片尾方便你截图存着"
+    },
+    {
+      "id": 50,
+      "start": 98.98,
+      "end": 101.36,
+      "text": "你平时拉行情踩过哪个接口的坑"
+    },
+    {
+      "id": 51,
+      "start": 101.36,
+      "end": 102.38,
+      "text": "评论区聊聊"
+    }
+  ]
+}

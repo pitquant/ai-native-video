@@ -1,0 +1,10 @@
+node_modules/
+.render/
+stills/
+voice/
+*.mp4
+*.wav
+*.mp3
+*.env
+.DS_Store
+__pycache__/

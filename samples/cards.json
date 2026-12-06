@@ -1,0 +1,104 @@
+{
+  "brandMark": "Q",
+  "handle": "@pitquant · Quant Engineering",
+  "slide1": {
+    "kicker": "个人量化 · 免费开源行情源",
+    "topPill": "合计19.9万★",
+    "titleLine1": "个人做量化必存：",
+    "titleLine2": "GitHub 8大免费行情源",
+    "subtitle": "别一上来就买几千块收费接口！8 套免门槛开源数据源（合计 19.9 万星）",
+    "footnote": "数据：GitHub API 2026-12-06 实时核验（8库均开源可用，按实时 Star 排序）。"
+  },
+  "items": [
+    {
+      "name": "OpenBB",
+      "tag": "多源底座",
+      "stars": 76095,
+      "starLabel": "7.6万",
+      "desc": "聚合全球股/债/宏观多源数据，原生适配 AI Agent 投研终端"
+    },
+    {
+      "name": "ccxt",
+      "tag": "加密统领",
+      "stars": 45098,
+      "starLabel": "4.5万",
+      "desc": "一套标准接口打通 100+ 加密交易所实时盘口与历史 K 线"
+    },
+    {
+      "name": "yfinance",
+      "tag": "美股首选",
+      "stars": 26098,
+      "starLabel": "2.6万",
+      "desc": "免 Key 一行代码拉美股/ETF/期权日线，入门美股回测最省事"
+    },
+    {
+      "name": "AKShare",
+      "tag": "A股王牌",
+      "stars": 23598,
+      "starLabel": "2.4万",
+      "desc": "A股/港美股/期货/宏观全免费，国内个人量化装机率第一"
+    },
+    {
+      "name": "TuShare",
+      "tag": "老牌财报",
+      "stars": 15513,
+      "starLabel": "1.6万",
+      "desc": "老牌国内行情与财报社区接口，基础财务指标整理最规整"
+    },
+    {
+      "name": "easyquotation",
+      "tag": "实时快照",
+      "stars": 5496,
+      "starLabel": "5.5k",
+      "desc": "轻量抓取新浪/腾讯 A 股实时盘口快照，毫秒级盯盘监控神器"
+    },
+    {
+      "name": "efinance",
+      "tag": "基金转债",
+      "stars": 4201,
+      "starLabel": "4.2k",
+      "desc": "免 Token 拉取 A 股、ETF、公募基金与可转债全量历史行情"
+    },
+    {
+      "name": "Ashare",
+      "tag": "极简双源",
+      "stars": 3960,
+      "starLabel": "4.0k",
+      "desc": "单文件 5KB 双源热备，一行函数直出 A 股日线与分钟 K 线"
+    }
+  ],
+  "slide2": {
+    "kicker": "免费行情源 · 4大场景直接抄",
+    "topPill": "建议收藏",
+    "titleLine1": "个人量化拿数据：",
+    "titleLine2": "4 大高频场景直接抄",
+    "subtitle": "按你做的市场挑 2 个组合装进 Python 或 AI Agent，零成本跑通回测：",
+    "combos": [
+      {
+        "scene": "A股新手回测",
+        "stack": "AKShare + Ashare",
+        "text": "全历史日线配 5KB 极简分钟线，免积分直接跑"
+      },
+      {
+        "scene": "美股与ETF",
+        "stack": "yfinance + OpenBB",
+        "text": "免 Key 快速拉历史价，搭 AI 投研直接接终端"
+      },
+      {
+        "scene": "盯盘与基金",
+        "stack": "easyquotation + efinance",
+        "text": "实时盘口快照配 ETF 与可转债历史一键补齐"
+      },
+      {
+        "scene": "加密跨市场",
+        "stack": "ccxt + OpenBB",
+        "text": "百所加密行情打通全球宏观指标，接口全统一"
+      }
+    ],
+    "tipLabel": "实测提醒：",
+    "tip": "免费源做策略初筛和学习完全够用；真要做多年严肃回测，记得补齐「退市标的」和复权口径，否则很容易跑出虚高假曲线。",
+    "ctaText": "先收藏8大免费源！你拉行情最顺手哪个？",
+    "ctaRight": "👉 @pitquant",
+    "footnote": "说明：仅作开源技术与工程学习分享，不涉及任何个股与投资建议。"
+  }
+}

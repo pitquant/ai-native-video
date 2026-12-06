@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>免费开源行情源</title>
+<style>
+*{box-sizing:border-box}html,body{width:1080px;height:1440px;margin:0;overflow:hidden}body{color:#172832;background:#f5f2e9;font-family:'Ubuntu Sans','Noto Sans CJK SC',sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}h1,h2,h3,p{margin:0}#stage{position:relative;width:100%;height:100%;background:radial-gradient(ellipse at 90% 49%,#e1e6e1,transparent 50%),linear-gradient(122deg,#fffcf4,#f3f0e6 68%);--accent:#245c67;--muted:#546568;--rule:#bec9c2}main{position:absolute;inset:68px 172px auto 68px}.mono{font-family:'Ubuntu Mono','Noto Sans CJK SC',monospace}header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--rule);padding-bottom:22px;font-size:30px;letter-spacing:.035em;color:var(--muted)}header span{display:flex;align-items:center;gap:15px}header span:before{content:'';width:19px;height:19px;border:5px solid var(--accent);border-radius:50%}h1,h2,h3{letter-spacing:-.055em;line-height:1.14}h2{font-size:84px;margin:35px 0 17px}.cover h1{font-size:146px;line-height:1.12;margin:58px 0 0 -4px;position:relative;z-index:1}.cover h1 b{color:var(--accent);font-size:1.12em}.cover canvas{position:absolute;width:708px;height:665px;left:320px;top:402px;filter:drop-shadow(0 22px 18px #46556528)}.total{position:absolute;top:703px;left:0}.total small,.total p{font-size:35px;color:var(--muted)}.total strong{display:block;color:var(--accent);font-size:118px;line-height:1.12;letter-spacing:-.065em}.total strong span{font-size:49px;letter-spacing:-.05em}.total p{margin-top:14px;font-family:'Ubuntu Mono',monospace}.axis,.summary-head{display:flex;align-items:baseline;justify-content:space-between;font-size:33px;color:var(--muted);margin-bottom:22px}.rows{border-top:2px solid var(--rule)}.row{padding:0 14px;border-bottom:1px solid var(--rule)}.row.basic-active{border-radius:12px;background:#214d58;color:#fffdf3;border-color:transparent;box-shadow:0 8px 14px #173d4917}.record{height:79px;display:grid;grid-template-columns:45px 274px 1fr 132px;align-items:center;gap:10px}.rank{color:var(--muted);font:34px 'Ubuntu Mono',monospace}.name{font-size:44px;letter-spacing:-.045em;white-space:nowrap}.track{height:11px;background:#cbd5ce}.bar{height:100%;background:#628a88}.value{text-align:right;white-space:nowrap;font-size:39px;letter-spacing:-.038em}.basic-active .rank{color:#d0e4d9}.basic-active .track{background:#53747a}.basic-active .bar{background:#f3c797}.extra{font-size:36px;color:#e4eee8;padding-left:55px;line-height:48px;height:0;overflow:hidden}.basic-active .extra{height:55px}.lookup .record{height:89px;grid-template-columns:45px 285px 1fr 135px}.use{font-size:36px;white-space:nowrap;color:#3b5d61}.lookup .row:nth-child(even){background:#d7e6db6e}
+#stage.screen{background:radial-gradient(ellipse at 97% 6%,#3b6067,transparent 65%),#193742;color:#f7f5eb;--muted:#c4d9d7;--rule:#527177;--accent:#edbc91}.screen h2{margin:57px 0 17px;font-size:91px}.screen .sub,.checks .sub{font-size:43px;color:var(--muted);margin-bottom:46px}.combo{display:grid;grid-template-columns:280px 1fr;align-items:center;gap:18px;border-top:2px solid var(--rule);padding:40px 0}.combo strong{font-size:42px;color:#d2ede2;letter-spacing:-.03em}.combo b{font-size:43px;letter-spacing:-.045em;white-space:nowrap}.checks h2{font-size:99px;margin-top:55px}.checks .sub{margin-bottom:47px}.step{display:flex;gap:23px;padding:28px 20px 31px;border-top:2px solid var(--rule)}.step>b{font:40px 'Ubuntu Mono',monospace;color:var(--accent);padding-top:10px}.step h3{font-size:62px}.step p{font-size:38px;line-height:1.4;margin-top:13px;color:var(--muted)}.step.focus{border-radius:15px;background:#dce8dc}.warning{margin-top:42px;padding:24px 23px;background:#214d58;color:#fffcf3;font-size:41px;font-weight:650;border-radius:12px}.caption{position:absolute;left:68px;width:840px;top:1140px;display:flex;justify-content:center;align-items:center;min-height:91px;pointer-events:none}.caption span{background:#182c36;color:#fffaf1;padding:14px 25px 16px;border-radius:14px;font-size:46px;font-weight:600;letter-spacing:-.025em;line-height:1.35;text-align:center;max-width:100%;text-wrap:balance}.screen+.caption span{background:#172b34}.caption span:empty{display:none}
+.record,.lookup .record{grid-template-columns:45px 315px 1fr 132px}
+</style>
+<div id="stage"><main></main><div class="caption"><span></span></div></div>
+<script src="knot.js"></script><script>
+const stage=document.querySelector('#stage'), main=document.querySelector('main'), caption=document.querySelector('.caption span');
+const fmt=n=>n.toLocaleString('en-US'), pad=n=>String(n).padStart(2,'0');
+const positions=['全球股债与宏观数据','加密交易所盘口与 K 线','美股、ETF 与期权行情','A 股、港美股与期货行情','国内行情与历史财报','A 股实时盘口快照','基金与可转债历史行情','双源日线与分钟线'];
+const shortUses=['多资产数据','加密盘口','美股行情','A 股行情','历史财报','实时快照','基金转债','日线分钟线'];
+let cards, cues, starts, total, ceiling, date, current;
+function header(title){return `<header><span>${title}</span><time class="mono">${date}</time></header>`}
+window.setup=function(payload){
+  cards=payload.cards; cues=payload.cues; starts=payload.starts;
+  total=cards.items.reduce((sum,v)=>sum+v.stars,0);
+  const top=Math.max(...cards.items.map(v=>v.stars)), unit=10**Math.floor(Math.log10(top));
+  ceiling=Math.ceil(top/unit)*unit;
+  date=cards.slide1.footnote.match(/\d{4}-\d{2}-\d{2}/)[0].replaceAll('-','.');
+};
+function mount(view){
+  current=view;stage.className=view;
+  if(view==='cover'){
+    main.innerHTML=header('GitHub 开源数据')+`<h1><b>${cards.items.length}</b> 个免费<br>开源行情源</h1><canvas width="735" height="690"></canvas><div class="total"><small>GitHub 星数合计</small><strong>${(total/10000).toFixed(1)}<span> 万★</span></strong><p>${fmt(total)} ★</p></div>`;
+  }else if(view==='rank'||view==='lookup'){
+    const lookup=view==='lookup';
+    const rows=cards.items.map((v,i)=>`<div class="row"><div class="record"><span class="rank">${pad(i+1)}</span><b class="name">${v.name}</b>${lookup?`<span class="use">${shortUses[i]}</span>`:`<div class="track"><div class="bar" style="width:${100*v.stars/ceiling}%"></div></div>`}<span class="value">${fmt(v.stars)}</span></div>${lookup?'':`<div class="extra">${positions[i]}</div>`}</div>`).join('');
+    main.innerHTML=header('GitHub 开源数据')+`<h2>${lookup?'行情源速查':'开源行情榜'}</h2><div class="axis"><span>${lookup?'按 GitHub 星数排序':'按星数排序'}</span><span class="mono">${lookup?'GitHub ★':`0 — ${fmt(ceiling)} ★`}</span></div><div class="rows">${rows}</div>`;
+  }else if(view==='screen'){
+    main.innerHTML=header('行情源组合')+'<h2>策略初筛</h2><p class="sub">按市场选数据源</p>'+cards.slide2.combos.map(c=>`<div class="combo"><strong>${c.scene}</strong><b>${c.stack}</b></div>`).join('');
+  }else{
+    main.innerHTML=header('回测数据检查')+'<h2>多年回测前</h2><p class="sub">核对数据的两件事</p><div class="step"><b>01</b><div><h3>补齐退市股</h3><p>把后来退市的股票也算进去。</p></div></div><div class="step"><b>02</b><div><h3>统一复权方式</h3><p>整段历史价格使用同一种复权方式。</p></div></div><div class="warning">漏掉任何一项，回测结果都可能虚高。</div>';
+  }
+}
+window.renderFrame=function(frame){
+  const t=frame/30, cue=cues.find(c=>t>=c.start&&t<c.end);
+  const view=t<starts[0]?'cover':t<cues[12].start?'rank':t<cues[13].start?'screen':t<cues[17].start?'checks':'lookup';
+  if(current!==view)mount(view);
+  caption.textContent=cue?.text??'';
+  if(view==='cover')sculpture(main.querySelector('canvas'),frame);
+  if(view==='rank'){
+    const active=starts.findLastIndex(s=>t>=s);
+    main.querySelectorAll('.row').forEach((el,i)=>el.classList.toggle('basic-active',i===active));
+  }
+  if(view==='checks'){
+    const steps=main.querySelectorAll('.step');
+    steps[0].classList.toggle('focus',t>=cues[14].start&&t<cues[15].start);
+    steps[1].classList.toggle('focus',t>=cues[15].start&&t<cues[16].start);
+    main.querySelector('.warning').style.visibility=t>=cues[16].start?'visible':'hidden';
+  }
+  // 浏览器只对像素发生变化的帧截图。编码器始终收到每一帧。
+  return view==='cover'?`cover-${frame}`:[view,cue?.text,starts.findLastIndex(s=>t>=s),cues.findLastIndex(c=>t>=c.start)].join('/');
+};
+</script></html>

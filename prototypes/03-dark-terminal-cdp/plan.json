@@ -1,0 +1,32 @@
+{
+  "audio": "./voice/voice-48k.wav",
+  "words": "./voice/voice.words.json",
+  "tail": 0.9,
+  "scenes": [
+    { "id": "cover" },
+    { "id": "rank", "from": "OpenBB" },
+    { "id": "tip", "from": "平时" },
+    { "id": "cta", "from": "先存着", "lead": 0.12 }
+  ],
+  "cues": [
+    ["收费接口", "paid"],
+    ["8 个", "count"],
+    ["20 万", "total"],
+    ["OpenBB", "item0"],
+    ["ccxt", "item1"],
+    ["yfinance", "item2"],
+    ["AKShare", "item3"],
+    ["TuShare", "item4"],
+    ["easyquotation", "item5"],
+    ["efinance", "item6"],
+    ["Ashare", "item7"],
+    ["初筛", "enough"],
+    ["但做多年", "serious"],
+    ["退市股", "check0"],
+    ["核对", "check1"],
+    ["不然", "otherwise"],
+    ["假曲线", "fake"],
+    ["先存着", "save"],
+    ["你平时", "ask"]
+  ]
+}
