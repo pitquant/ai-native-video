@@ -116,3 +116,4 @@ This repo deliberately stays **headless, minimal, and code-first**. Compared wit
 5. **Non-engineer usability**: How to bound layout regressions and aesthetic floors when non-coding operators run the Agent loop without an engineer inspecting code?
 
 > Deep-dive architectural trade-offs and implementation notes: [`docs/architecture-decisions.md`](docs/architecture-decisions.md).
+> Capability roadmap & anti-premature-abstraction principles: [`docs/roadmap.md`](docs/roadmap.md).

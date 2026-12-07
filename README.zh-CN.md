@@ -110,3 +110,4 @@
    - Code-as-Video 的假设是“Agent 替人写 HTML/Canvas，人通过看关键帧/成片给反馈”。这套闭环在脱离资深工程师兜底、交给普通运营或通用 Agent 执行时，失控率与审美下限该如何兜住？
 
 > 详细工程决策与底层实现细节见 [`docs/architecture-decisions.md`](docs/architecture-decisions.md)。
+> 能力演进路线图与「反提前封装」原则见 [`docs/roadmap.md`](docs/roadmap.md)。
